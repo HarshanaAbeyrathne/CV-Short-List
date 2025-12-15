@@ -1,0 +1,11 @@
+activate venv
+    cd backend
+    py -m venv .venv
+    .\.venv\Scripts\activate.bat
+
+activate backend dependencies
+    pip install fastapi
+    pip install uvicorn
+
+run server
+    uvicorn main:app --reload --port 8000

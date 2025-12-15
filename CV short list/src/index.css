@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+.card {
+  @apply rounded-2xl border border-slate-800 bg-slate-900/40 p-5;
+}
+
+.btn-primary {
+  @apply rounded-xl border border-slate-700 bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-950 disabled:opacity-40;
+}
+
+.btn-outline {
+  @apply rounded-xl border border-slate-800 px-3 py-2 text-xs hover:bg-slate-900;
+}
